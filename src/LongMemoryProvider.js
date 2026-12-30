@@ -8,7 +8,7 @@ export default class LongMemoryProvider {
 
     async connect() {
         if (!this.memory) {
-            // eslint-disable-next-line import/no-extraneous-dependencies
+            // eslint-disable-next-line import/no-extraneous-dependencies, import/no-unresolved
             const { createMemory } = await import('longmemory');
             const config = {};
             for (const key of ALLOWED_OPTIONS) {
